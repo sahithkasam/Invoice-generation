@@ -1,5 +1,7 @@
 # Invoice Generation Flow
 
+**Live demo:** https://sahithkasam.github.io/Invoice-generation/
+
 Admin panel for generating invoices from orders — built with React + Vite,
 plain CSS (no Tailwind/MUI per the task requirements).
 
@@ -13,6 +15,12 @@ mock server that returns realistic order/invoice data in the shapes the
 task describes. Everything on the frontend goes through one file
 (`src/api.js`), so pointing this at a real backend later is just a matter
 of changing the base URL there.
+
+The live demo has no backend behind it at all — `src/api.js` falls back to
+bundled mock data (`src/mockData.js`) whenever the real API isn't
+reachable, so the deployed link works standalone. Run it locally with
+`server/mock_api.py` running to see it talk to an actual HTTP server
+instead.
 
 ## Running it
 
